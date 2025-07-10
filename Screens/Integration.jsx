@@ -1011,7 +1011,7 @@ const Integration = () => {
           isOn={isDefinite}
           onColor="green"
           offColor="red"
-          size='medium'
+          size="large"
           onToggle={isOn => setIsDefinite(isOn)}
         />
 
