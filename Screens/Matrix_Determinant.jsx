@@ -880,7 +880,7 @@ const DeterminantCalculator = () => {
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: 'white' }}>
-      <KeyboardAwareScrollView contentContainerStyle={{padding: 20, paddingBottom: 80}}
+      <KeyboardAwareScrollView contentContainerStyle={{paddingBottom: 80}}
                                 showsVerticalScrollIndicator={false}
                                 extraScrollHeight={180}
                                 enableOnAndroid={true}
@@ -1046,7 +1046,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   calculateButton: {
-    paddingVertical: 16,
+    paddingVertical: 12,
     backgroundColor: '#2563eb',
     borderRadius: 6,
     alignItems: 'center',
