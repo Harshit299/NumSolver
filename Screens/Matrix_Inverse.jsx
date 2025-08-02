@@ -354,7 +354,7 @@ const MatrixInverseCalculator = () => {
 
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: 'white' }}>
-      <KeyboardAwareScrollView contentContainerStyle={{padding: 20, paddingBottom: 80}}
+      <KeyboardAwareScrollView contentContainerStyle={{padding: 10, paddingBottom: 80}}
                                 showsVerticalScrollIndicator={false}
                                 extraScrollHeight={180}
                                 enableOnAndroid={true}
