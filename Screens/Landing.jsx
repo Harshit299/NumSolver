@@ -133,7 +133,7 @@ const Landing = () => {
           <TouchableOpacity style = {styles.textBox}
                             onPress={() => navigation.navigate('EqnsMethodsListings')} activeOpacity={0.9}> 
             <View style={{height: 110, width: 5, backgroundColor: 'green', position: 'absolute'}}/>
-            <Text style={{fontSize: 23, fontFamily: 'italic', paddingHorizontal: 40, marginTop: 40}}>
+            <Text style={{fontSize: 22, fontFamily: 'italic', paddingHorizontal: 40, marginTop: 37}}>
                 Solve system of equations
             </Text>
           </TouchableOpacity>
